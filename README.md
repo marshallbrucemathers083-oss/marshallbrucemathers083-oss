@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+# Hey, I'm Rezon 👋<br><br>I'm a **Software Engineering student at SMKN 1 Bantul** 🇮🇩 who loves **Web Development, Linux, and experimenting with technology**.<br><br>I'm especially passionate about **Arch Linux, OS customization, dual-booting, and web development**. I also enjoy randomly coming up with ideas for website projects just for fun and turning those ideas into something real.<br><br>### 💻 What I'm Into<br><br>* 🌐 **Web Development** — HTML, CSS, JavaScript, PHP<br>* 🐧 **Arch Linux Enthusiast** — customization, ricing, troubleshooting & system tweaking<br>* 💿 **OS & Dual-Boot** — experimenting with different operating systems and configurations<br>* 💡 **Project Ideas** — constantly coming up with random website ideas and trying to build them<br>* 🔐 **Cybersecurity** — still interested, but currently more focused on development and Linux<br>* 🤖 **AI-Assisted Development** — frequently using ChatGPT, Gemini, DesignArenaAI, and Claude Code to explore ideas, learn, and build projects<br><br>### 🛠️ Technologies<br><br>`HTML` `CSS` `JavaScript` `PHP` `Python` `C#` `Git` `Linux`<br><br>> **Build. Learn. Break. Fix. Repeat.** ⚡<br><br>**Currently:** Learning, building random projects, customizing Arch Linux, and figuring out what to build next. 🚀<br>
 
-<!--
-**marshallbrucemathers083-oss/marshallbrucemathers083-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/zonichoyy09) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@micmurders) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat&logo=windows-terminal&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat&logo=laravel&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&logo=Apache%20Airflow&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=flat&logo=steam&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=marshallbrucemathers083-oss&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=marshallbrucemathers083-oss&theme=shadow_blue&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=marshallbrucemathers083-oss&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=marshallbrucemathers083-oss&icon=2&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
